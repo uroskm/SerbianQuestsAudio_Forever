@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Serbian Quests Audio - Forever |cff8888ff(Srpski)|r
+## Notes: Serbian voice-over for the quests WoW: Forever added.|n|nSrpski glas: novi zadaci iz WoW: Forever.
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## Author: SerbianQuests contributors
+## Dependencies: SerbianQuests
+## Category: Translations
+## X-Curse-Project-ID: 1867491
+## X-License: Narration generated with Google Gemini TTS from the SerbianQuests translation.
+
+Manifest.lua

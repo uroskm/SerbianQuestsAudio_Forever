@@ -1,0 +1,13 @@
+# Never commit keys or local tools
+*.env
+.env*
+*.key
+*.pem
+__pycache__/
+*.py[co]
+# Packager output and editor files
+.release/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
