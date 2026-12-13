@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2
+- Voice-over for the 46 quests added in Serbian Quests v0.11.1, 25 of them in the Riverglades, and
+  for progress and completion texts that were missing.
+- Fixed voices: Magus Voidglare, High Executor Darthalia, Deathstalker Masoj, Carolai Anise and
+  Junior Apothecary Holland now sound like themselves.
+
 ## v1.0.1
 - **New narrator voice** for the quests that start or end at an object or item (notes, posters,
   Craftsman's Writs). The old one was quiet and often close to a whisper; the new one is a hearty
