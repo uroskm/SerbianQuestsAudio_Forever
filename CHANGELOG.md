@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.4
+- Voice-over for Beneath Nordrassil (Serbian Quests v0.11.3).
+
 ## v1.0.3
 - Voice-over for the second copies of In Service of Zephras and The Broken Construct (Serbian Quests v0.11.2).
 
