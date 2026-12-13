@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.3
+- Voice-over for the second copies of In Service of Zephras and The Broken Construct (Serbian Quests v0.11.2).
+
 ## v1.0.2
 - Voice-over for the 46 quests added in Serbian Quests v0.11.1, 25 of them in the Riverglades, and
   for progress and completion texts that were missing.
