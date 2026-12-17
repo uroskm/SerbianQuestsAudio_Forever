@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.6
+- Voice-over for the 33 new quests in Serbian Quests v0.11.5, and the new hand-in texts of three
+  Powderfuse Port quests.
+
 ## v1.0.5
 - Voice-over for the 8 Powderfuse Port quests and 4 reported quests in Serbian Quests v0.11.4.
 - Friz Frazzlespark now has a female goblin voice.
