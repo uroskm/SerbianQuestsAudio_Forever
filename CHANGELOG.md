@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.7
+- Voice-over for the 24 new Riverglades quests in Serbian Quests v0.11.6.
+
 ## v1.0.6
 - Voice-over for the 33 new quests in Serbian Quests v0.11.5, and the new hand-in texts of three
   Powderfuse Port quests.

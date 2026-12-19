@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Serbian Quests Audio - Forever |cff8888ff(Srpski)|r
 ## Notes: Serbian voice-over for the quests WoW: Forever added.|n|nSrpski glas: novi zadaci iz WoW: Forever.
-## Version: 1.0.6
+## Version: 1.0.7
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## Author: SerbianQuests contributors
 ## Dependencies: SerbianQuests
