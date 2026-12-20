@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.9
+- Voice-over for the 8 new quests in Serbian Quests v0.11.8.
+
 ## v1.0.8
 - Voice-over for the 39 new quests in Serbian Quests v0.11.7: the camping questline, Hemet
   Nesingwary, the Dalaran archmages, Farholde, Argo Brinewhistle, Khan Hratha and more.
