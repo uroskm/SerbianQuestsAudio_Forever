@@ -4,5 +4,9 @@ manual-changelog:
   filename: CHANGELOG.md
   markup-type: markdown
 
+# CurseForge relations, by the project's address name.
+required-dependencies:
+  - serbianquests
+
 ignore:
   - .github
