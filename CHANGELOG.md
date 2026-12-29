@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.15
+- Voice-over for the 36 new quests in Serbian Quests v0.11.15.
+
 ## v1.0.14
 - Voice-over for the 71 new quests in Serbian Quests v0.11.13.
 
